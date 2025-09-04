@@ -1,0 +1,79 @@
+{
+  "dependencies": {
+    "@angular/common": "^20.2.1",
+    "@angular/compiler": "^20.2.1",
+    "@angular/core": "^20.2.1",
+    "@angular/forms": "^20.2.1",
+    "@angular/material": "^20.2.0",
+    "@angular/platform-browser": "^20.2.1",
+    "@angular/router": "^20.2.1",
+    "rxjs": "~7.8.2",
+    "tslib": "^2.8.1"
+  },
+  "devDependencies": {
+    "@angular/build": "^20.2.0",
+    "@angular/cli": "^20.2.0",
+    "@angular/compiler-cli": "^20.2.1",
+    "@types/jasmine": "~5.1.9",
+    "angular-eslint": "20.1.1",
+    "eslint": "^9.20.0",
+    "eslint-plugin-jsonc": "^2.20.1",
+    "eslint-plugin-playwright": "^2.2.2",
+    "eslint-plugin-simple-import-sort": "^12.1.1",
+    "husky": "^9.1.7",
+    "jasmine-core": "~5.9.0",
+    "jsonc-eslint-parser": "^2.4.0",
+    "karma": "~6.4.4",
+    "karma-chrome-launcher": "~3.2.0",
+    "karma-coverage": "~2.2.1",
+    "karma-jasmine": "~5.1.0",
+    "karma-jasmine-html-reporter": "~2.1.0",
+    "prettier": "^3.6.2",
+    "prettier-plugin-css-order": "^2.1.2",
+    "prettier-plugin-sort-json": "^4.1.1",
+    "typescript": "~5.9.2",
+    "typescript-eslint": "8.40.0"
+  },
+  "engines": {
+    "node": ">=22.19.0",
+    "npm": ">=10.9.3"
+  },
+  "lint-staged": {
+    "*.html": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.json": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{css,scss}": [
+      "prettier --write"
+    ],
+    "*.{ts,js}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "package.json": [
+      "npm audit --audit-level=high",
+      "prettier --write"
+    ]
+  },
+  "name": "angular-scaffolding-2025",
+  "private": true,
+  "scripts": {
+    "build": "ng build",
+    "dev": "ng serve --configuration dev --open",
+    "format": "prettier --write \"src/**/*.{ts,html,scss}\" \"*.json\"",
+    "lint": "ng lint && eslint \"*.json\"",
+    "lint:fix": "eslint \"src/**/*.{ts,js}\" --fix && eslint \"*.json\" --fix",
+    "ng": "ng",
+    "precommit:check": "npm run lint && npm run test -- --watch=false --browsers=ChromeHeadless",
+    "prepare": "husky",
+    "start": "ng serve",
+    "test": "ng test",
+    "watch": "ng build --watch --configuration development"
+  },
+  "type": "module",
+  "version": "0.0.0"
+}

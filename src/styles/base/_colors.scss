@@ -1,0 +1,150 @@
+// Whites and light neutrals
+$color-blue-sky-10: #fbfdfe;
+$color-grey-15: #d9d9d9;
+$color-grey-5: #f5f5f5;
+$color-grey-background-os: #d0d0d0;
+$color-light: #f2f2f2;
+$color-primary-blue-light: #e5eaf2;
+$color-soft-blue-20: #e3eef8;
+$color-white: #fff;
+
+// Medium grays
+$color-breadcrumb-separator: #99accd;
+$color-grey-40: #999999;
+$color-grey-45: #8c8c8c;
+$color-grey-border: #aaaaaa;
+$color-grey-default: #757575;
+$color-grey-disabled: #a0a0a0;
+$color-grey-table: #fafafa;
+$color-grey: #cfcfcf;
+
+// Dark grays
+$color-dark: #333333;
+$color-grey-60: #666666;
+$color-grey-70: #555555;
+$color-grey-active-navbar: #343333;
+$color-grey-dark: #808080;
+$color-grey-hover: #595959;
+
+// Blacks
+$color-black-neutral: #1a1a1a;
+$color-black: #000000;
+
+// Blues
+$color-blue-60: #6682b6;
+$color-blue-80: #33599e;
+$color-blue-sky: #72acdc;
+$color-info: #72acdc;
+$color-link-disabled: #aacdea;
+$color-link: #2d8ddb;
+$color-primary-blue-hover: #00286f;
+$color-primary-blue-light: #e5eaf2;
+$color-primary-blue: #002f82;
+
+// Yellows/Oranges
+$bg-color-badge-in-progress: #ffca1333;
+$color-badge-in-progress: #604501;
+$color-primary-yellow: #ffb700;
+$color-warning-20: #fce8de;
+$color-warning-dark: #f28c5a;
+$color-warning: $color-primary-yellow;
+$cta-color: $color-primary-yellow;
+$color-selected-yellow: #ffb7001a;
+
+// Reds
+$bg-color-badge-closed: #ff372533;
+$color-badge-closed: #850b00;
+$color-danger-20: #f8d9dd;
+$color-danger-dark: #be0f12;
+$color-danger-transparent-20: #ff372533;
+$color-danger: #ff3725;
+$color-error: #ef4444;
+
+// Greens
+$color-green: #6ab67b;
+$color-success-20: #d4f8d4cc;
+$color-success-dark: #55a550;
+$color-success: #064b01;
+
+$colors: (
+  // Whites and light neutrals
+  'color-blue-sky-10': $color-blue-sky-10,
+  'color-grey-15': $color-grey-15,
+  'color-grey-5': $color-grey-5,
+  'color-grey-background-os': $color-grey-background-os,
+  'color-light': $color-light,
+  'color-soft-blue-20': $color-soft-blue-20,
+  'color-white': $color-white,
+
+  // Medium grays
+  'color-breadcrumb-separator': $color-breadcrumb-separator,
+  'color-grey-40': $color-grey-40,
+  'color-grey-45': $color-grey-45,
+  'color-grey-border': $color-grey-border,
+  'color-grey-default': $color-grey-default,
+  'color-grey-disabled': $color-grey-disabled,
+  'color-grey-table': $color-grey-table,
+  'color-grey': $color-grey,
+
+  // Dark grays
+  'color-dark': $color-dark,
+  'color-grey-60': $color-grey-60,
+  'color-grey-70': $color-grey-70,
+  'color-grey-active-navbar': $color-grey-active-navbar,
+  'color-grey-dark': $color-grey-dark,
+  'color-grey-hover': $color-grey-hover,
+
+  // Blacks
+  'color-black-neutral': $color-black-neutral,
+  'color-black': $color-black,
+
+  // Blues
+  'color-blue-60': $color-blue-60,
+  'color-blue-80': $color-blue-80,
+  'color-blue-sky': $color-blue-sky,
+  'color-info': $color-info,
+  'color-link-disabled': $color-link-disabled,
+  'color-link': $color-link,
+  'color-primary-blue-light': $color-primary-blue-light,
+  'color-primary-blue': $color-primary-blue,
+
+  // Yellows/Oranges
+  'bg-color-badge-in-progress': $bg-color-badge-in-progress,
+  'color-badge-in-progress': $color-badge-in-progress,
+  'color-primary-yellow': $color-primary-yellow,
+  'color-warning': $color-warning,
+  'cta-color': $cta-color,
+  'color-selected-yellow': $color-selected-yellow,
+
+  // Reds
+  'bg-color-badge-closed': $bg-color-badge-closed,
+  'color-badge-closed': $color-badge-closed,
+  'color-danger-transparent-20': $color-danger-transparent-20,
+  'color-danger': $color-danger,
+  'color-error': $color-error,
+
+  // Greens
+  'color-green': $color-green,
+  'color-success-20': $color-success-20,
+  'color-success': $color-success
+);
+
+@each $color, $value in $colors {
+  :root {
+    --#{$color}: #{$value};
+  }
+
+  .u-#{$color} {
+    color: #{$value};
+    &:before {
+      color: #{$value};
+    }
+  }
+
+  .u-bg-#{$color} {
+    background-color: #{$value};
+    &:before {
+      color: #{$value};
+    }
+  }
+}

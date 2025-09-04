@@ -1,0 +1,152 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "cli": {
+    "analytics": false,
+    "schematicCollections": ["angular-eslint"]
+  },
+  "newProjectRoot": "projects",
+  "projects": {
+    "angular-scaffolding-2025": {
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "configurations": {
+            "demo": {
+              "extractLicenses": false,
+              "optimization": false,
+              "sourceMap": true
+            },
+            "dev": {
+              "budgets": [
+                {
+                  "maximumError": "6mb",
+                  "maximumWarning": "3mb",
+                  "type": "initial"
+                },
+                {
+                  "maximumError": "8kB",
+                  "maximumWarning": "4kB",
+                  "type": "anyComponentStyle"
+                }
+              ],
+              "outputHashing": "all"
+            },
+            "prod": {
+              "budgets": [
+                {
+                  "maximumError": "6mb",
+                  "maximumWarning": "3mb",
+                  "type": "initial"
+                },
+                {
+                  "maximumError": "8kB",
+                  "maximumWarning": "4kB",
+                  "type": "anyComponentStyle"
+                }
+              ],
+              "outputHashing": "all"
+            },
+            "test": {
+              "budgets": [
+                {
+                  "maximumError": "6mb",
+                  "maximumWarning": "3mb",
+                  "type": "initial"
+                },
+                {
+                  "maximumError": "8kB",
+                  "maximumWarning": "4kB",
+                  "type": "anyComponentStyle"
+                }
+              ],
+              "outputHashing": "all"
+            }
+          },
+          "defaultConfiguration": "prod",
+          "options": {
+            "assets": ["src/assets", "src/favicon.ico"],
+            "browser": "src/main.ts",
+            "index": "src/index.html",
+            "inlineStyleLanguage": "scss",
+            "styles": ["src/styles/styles.scss"],
+            "tsConfig": "tsconfig.app.json"
+          }
+        },
+        "extract-i18n": {
+          "builder": "@angular/build:extract-i18n"
+        },
+        "lint": {
+          "builder": "@angular-eslint/builder:lint",
+          "options": {
+            "lintFilePatterns": ["src/**/*.ts", "src/**/*.html"]
+          }
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "configurations": {
+            "demo": {
+              "buildTarget": "angular-scaffolding-2025:build:demo"
+            },
+            "dev": {
+              "buildTarget": "angular-scaffolding-2025:build:dev"
+            },
+            "prod": {
+              "buildTarget": "angular-scaffolding-2025:build:prod"
+            },
+            "test": {
+              "buildTarget": "angular-scaffolding-2025:build:test"
+            }
+          },
+          "defaultConfiguration": "demo"
+        },
+        "test": {
+          "builder": "@angular/build:karma",
+          "options": {
+            "assets": [
+              {
+                "glob": "**/*",
+                "input": "public"
+              }
+            ],
+            "inlineStyleLanguage": "scss",
+            "styles": ["src/styles/styles.scss"],
+            "tsConfig": "tsconfig.spec.json"
+          }
+        }
+      },
+      "prefix": "app",
+      "projectType": "application",
+      "root": "",
+      "schematics": {
+        "@schematics/angular:component": {
+          "changeDetection": "OnPush",
+          "style": "scss",
+          "type": "component"
+        },
+        "@schematics/angular:directive": {
+          "type": "directive"
+        },
+        "@schematics/angular:guard": {
+          "typeSeparator": "."
+        },
+        "@schematics/angular:interceptor": {
+          "typeSeparator": "."
+        },
+        "@schematics/angular:module": {
+          "typeSeparator": "."
+        },
+        "@schematics/angular:pipe": {
+          "typeSeparator": "."
+        },
+        "@schematics/angular:resolver": {
+          "typeSeparator": "."
+        },
+        "@schematics/angular:service": {
+          "type": "service"
+        }
+      },
+      "sourceRoot": "src"
+    }
+  },
+  "version": 1
+}

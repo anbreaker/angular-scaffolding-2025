@@ -1,0 +1,7 @@
+www
+coverage
+node_modules
+.angular
+.husky/
+*.log
+package-lock.json
