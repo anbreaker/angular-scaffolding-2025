@@ -1,0 +1,47 @@
+{
+  "app": {
+    "description": "Aplicación moderna con Angular 20, Signals y Zoneless",
+    "title": "Mi Aplicación Angular",
+    "welcome": "¡Bienvenido!"
+  },
+  "buttons": {
+    "cancel": "Cancelar",
+    "close": "Cerrar",
+    "confirm": "Confirmar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "save": "Guardar"
+  },
+  "common": {
+    "address": "Dirección",
+    "city": "Ciudad",
+    "country": "País",
+    "email": "Correo electrónico",
+    "name": "Nombre",
+    "phone": "Teléfono"
+  },
+  "language": {
+    "current": "Idioma actual",
+    "en": "Inglés",
+    "english": "Inglés",
+    "es": "Español",
+    "portuguese": "Portugués",
+    "pt": "Portugués",
+    "selector": "Seleccionar idioma",
+    "spanish": "Español"
+  },
+  "messages": {
+    "confirm": "¿Estás seguro?",
+    "error": "Ha ocurrido un error",
+    "loading": "Cargando...",
+    "noData": "No hay datos disponibles",
+    "saved": "Guardado correctamente",
+    "success": "Operación completada con éxito"
+  },
+  "navigation": {
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "dashboard": "Panel",
+    "home": "Inicio"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "contact": "Contact",
+    "about": "About"
+  },
+  "messages": {
+    "success": "Operation completed successfully",
+    "saved": "Saved successfully",
+    "noData": "No data available",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "confirm": "Are you sure?"
+  },
+  "language": {
+    "spanish": "Spanish",
+    "selector": "Select language",
+    "pt": "Portuguese",
+    "portuguese": "Portuguese",
+    "es": "Spanish",
+    "english": "English",
+    "en": "English",
+    "current": "Current language"
+  },
+  "common": {
+    "phone": "Phone",
+    "name": "Name",
+    "email": "Email",
+    "country": "Country",
+    "city": "City",
+    "address": "Address"
+  },
+  "buttons": {
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "close": "Close",
+    "cancel": "Cancel"
+  },
+  "app": {
+    "welcome": "Welcome!",
+    "title": "My Angular Application",
+    "description": "Modern application with Angular 20, Signals and Zoneless"
+  }
+}
