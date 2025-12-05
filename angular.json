@@ -98,20 +98,6 @@
             }
           },
           "defaultConfiguration": "demo"
-        },
-        "test": {
-          "builder": "@angular/build:karma",
-          "options": {
-            "assets": [
-              {
-                "glob": "**/*",
-                "input": "public"
-              }
-            ],
-            "inlineStyleLanguage": "scss",
-            "styles": ["src/styles/styles.scss"],
-            "tsConfig": "tsconfig.spec.json"
-          }
         }
       },
       "prefix": "app",

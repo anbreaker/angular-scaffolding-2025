@@ -13,6 +13,16 @@ out-tsc/
 tmp/
 www/
 
+# Build artifacts
+dist/
+3rdpartylicenses.txt
+prerendered-routes.json
+
+# Vitest
+.vitest/
+coverage/
+*.log
+
 # Environment variables
 .env
 
